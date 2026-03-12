@@ -3,66 +3,66 @@
 ```
 
 Admin{
-    admin_id: string(ObjectID),  
+    adminId: string(ObjectID),  
     name: string,
     password: string,
     email: string,
-    created_at: date
+    createdAt: date
 }
 
 Company{
-    company_id: string(ObjectID),
+    companyId: string(ObjectID),
     name: string,
     password: string,
     email: string,
     address: string,
-    contact: string,
+    phone: string,
     description: string,
-    logo: string(logo_image_url),
-    created_at: date
+    logoUrl: string(logoImageUrl),
+    createdAt: date
 }
 
 Student{
-    student_id: string(ObjectID),
+    studentId: string(ObjectID),
     name: string,
     password: string,
     email: string,
-    admission_year: int,
+    admissionYear: int,
     department: string,
     cgpa: float,
     gpa: list[float],
     arrears: list[strings],
-    active_arrears: list[strings],
-    created_at: date
+    activeArrears: list[strings],
+    createdAt: date
 }
 
 Drive{
-    drive_id: string(ObjectID),
-    company_id: foreign key,
-    approval_status: boolean (admin approval status),
-    drive_active: boolean,
-    job_description: string,
+    driveId: string(ObjectID),
+    companyId: foreignKey,
+    approvalStatus: boolean (admin approval status),
+    driveActive: boolean,
+    jobDescription: string,
     skills: list[string],
     salary: string,
-    type: Enum(Intern/FullTime),
-    end_date: date,
+    jobType: Enum(Intern/FullTime),
+    endDate: date,
     requirements: {
-        min_cgpa: float,
-        year: list[int],
+        minCgpa: float,
+        years: list[int],
         departments: list[string],
-        no_history_arrear: boolean,
-        no_standing_arrear: boolean
+        noHistoryArrears: boolean,
+        noStandingArrears: boolean
     }
-    created_at: date
+    createdAt: date
 }
 
 Application{
-    application_id: string(ObjectID),
-    student_id: foreign_key,
-    drive_id: foreign_key,
-    resume_url: string,
+    applicationId: string(ObjectID),
+    studentId: foreignKey,
+    driveId: foreignKey,
+    resumeUrl: string,
     status: Enum(Accept/Reject/Pending),
-    created_at: date
+    createdAt: date
 }
 
 ```
