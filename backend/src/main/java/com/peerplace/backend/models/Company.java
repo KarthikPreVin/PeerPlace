@@ -12,11 +12,13 @@ public class Company {
     private String companyId;
     private String name;
     private String password;
+    private Boolean approvalStatus;
     @Indexed(unique=true)
     private String email;
     private String phone;
     private String description;
     private String logoUrl;
+
     
     @CreatedDate
     private LocalDateTime createdAt;

@@ -11,5 +11,5 @@ import org.springframework.stereotype.Repository;
 public interface DriveRepository extends MongoRepository<Drive, String>{
     List<Drive> findByCompanyId(String companyId);
     List<Drive> findByDriveActiveTrueAndApprovalStatusTrue();
-    List<Drive> findByApprovalStatusFalse();
+    List<Drive> findByApprovalStatus(Boolean approvalStatus);
 }

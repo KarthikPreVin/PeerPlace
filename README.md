@@ -66,3 +66,31 @@ Application{
 }
 
 ```
+ENDPOINTS
+
+```
+/api/admin/login
+/api/admin/get-drive-by-approval-status (true/false)
+/api/admin/approve-drive
+/api/admin/reject-drive
+/api/admin/get-company-by-approval-status (true/false)
+/api/admin/approve-company
+/api/admin/reject-company
+/api/admin/get-student-by-id
+
+/api/company/login
+/api/company/register
+/api/company/post-drive
+/api/company/view-drive-status
+/api/company/accept-student
+/api/company/reject-student
+/api/company/get-applicants-by-drive
+/api/company/get-active-drives
+
+
+/api/student/login
+/api/student/register
+/api/student/get-valid-drives
+/api/student/apply-to-drive
+/api/student/view-application-status
+```
